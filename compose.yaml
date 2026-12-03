@@ -1,0 +1,8 @@
+name: portfolio-marie-malbrouqui
+services:
+  portfolio:
+    build: .
+    container_name: portfolio-marie-malbrouqui
+    ports:
+      - "8094:80"
+    restart: unless-stopped
